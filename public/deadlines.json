@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T13:10:44.400437+00:00",
+  "generatedAt": "2026-11-28T21:01:38.463251+00:00",
   "courses": [
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
@@ -23,19 +23,6 @@
     }
   ],
   "deadlines": [
-    {
-      "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
-      "courseName": "Term 7 and Term 8 Final Project Submission",
-      "courseArchived": false,
-      "title": "Agreement",
-      "assignmentType": "Agreement Submission",
-      "category": "other",
-      "dueAt": "2026-11-27T22:30:00+05:30",
-      "complete": false,
-      "learnerHasAccess": true,
-      "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+PJ71x+BBA_DBE_B1/jump_to/block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@sequential+block@477c9b9986624f2e8482fb4a1fa8c9d3",
-      "blockId": "block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@html+block@2564ab5ef1cd481eae95abe88a4c90df"
-    },
     {
       "courseId": "course-v1:IIMBx+EP71x+BBA_DBE_B1",
       "courseName": "Startup Dilemmas: Founding or Joining",
