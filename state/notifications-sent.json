@@ -1,21 +1,4 @@
 {
-  "2026-11-29T22:30:00+05:30": {
-    "buckets": {
-      "12h": {
-        "id": "3cdf779e-1847-40b9-ab21-7a6aa39473ea",
-        "sendAfter": "2026-11-29T10:30:00+05:30",
-        "status": "scheduled"
-      },
-      "1h": {
-        "id": "91afdc8a-c6f9-4aef-9f72-c6b3ce682668",
-        "sendAfter": "2026-11-29T21:30:00+05:30",
-        "status": "scheduled"
-      }
-    },
-    "members": [
-      "course-v1:IIMBx+EP71x+BBA_DBE_B1|block-v1:IIMBx+EP71x+BBA_DBE_B1+type@html+block@aa08ac8e3cc946ad9c9857c6a144435b"
-    ]
-  },
   "2026-12-01T16:00:00+05:30": {
     "buckets": {
       "1h": {
