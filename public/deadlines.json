@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:37:29.575528+00:00",
+  "generatedAt": "2026-12-08T15:38:55.100866+00:00",
   "courses": [
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
@@ -19,7 +19,7 @@
       "complete": false,
       "learnerHasAccess": true,
       "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+PJ71x+BBA_DBE_B1/jump_to/block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@sequential+block@f3dab161ff2241a39211bfbab2225cdc",
-      "blockId": "block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@html+block@9d8f6e0b0d874e8aa5d18dc04e6cb98c"
+      "blockId": "block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@html+block@572749bd5c4b489e919ff7ab77a0fe0a"
     },
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
