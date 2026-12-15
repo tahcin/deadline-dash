@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:37:31.433243+00:00",
+  "generatedAt": "2026-12-15T14:05:24.910325+00:00",
   "courses": [
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
@@ -15,7 +15,7 @@
       "title": "Interim Report",
       "assignmentType": "Interim Report",
       "category": "other",
-      "dueAt": "2026-12-14T22:30:00+05:30",
+      "dueAt": "2026-12-18T22:30:00+05:30",
       "complete": false,
       "learnerHasAccess": true,
       "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+PJ71x+BBA_DBE_B1/jump_to/block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@sequential+block@f3dab161ff2241a39211bfbab2225cdc",
