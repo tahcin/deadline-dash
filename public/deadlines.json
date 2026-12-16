@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-16T07:01:30.941494+00:00",
+  "generatedAt": "2026-12-16T18:04:32.206729+00:00",
   "courses": [
+    {
+      "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
+      "name": "Customer Relationship Management",
+      "isArchived": false
+    },
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
       "name": "Term 7 and Term 8 Final Project Submission",
@@ -20,6 +25,19 @@
       "learnerHasAccess": true,
       "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+PJ71x+BBA_DBE_B1/jump_to/block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@sequential+block@f3dab161ff2241a39211bfbab2225cdc",
       "blockId": "block-v1:IIMBx+PJ71x+BBA_DBE_B1+type@html+block@572749bd5c4b489e919ff7ab77a0fe0a"
+    },
+    {
+      "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
+      "courseName": "Customer Relationship Management",
+      "courseArchived": false,
+      "title": "1.7 Continuous Learning Assessment - 1",
+      "assignmentType": "Continuous Learning Assessments",
+      "category": "cla",
+      "dueAt": "2026-12-23T22:30:00+05:30",
+      "complete": false,
+      "learnerHasAccess": true,
+      "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+MK82x+BBA_DBE_B1/jump_to/block-v1:IIMBx+MK82x+BBA_DBE_B1+type@sequential+block@2749931d57ce4b1e873200e5e19af4a6",
+      "blockId": "block-v1:IIMBx+MK82x+BBA_DBE_B1+type@problem+block@af4732930107409c90a8d255ab18dac9"
     },
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
