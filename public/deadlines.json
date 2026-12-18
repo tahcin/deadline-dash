@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:48:13.716995+00:00",
+  "generatedAt": "2026-12-18T16:21:22.709268+00:00",
   "courses": [
     {
       "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
@@ -34,7 +34,7 @@
       "assignmentType": "Continuous Learning Assessments",
       "category": "cla",
       "dueAt": "2026-12-23T22:30:00+05:30",
-      "complete": false,
+      "complete": true,
       "learnerHasAccess": true,
       "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+MK82x+BBA_DBE_B1/jump_to/block-v1:IIMBx+MK82x+BBA_DBE_B1+type@sequential+block@2749931d57ce4b1e873200e5e19af4a6",
       "blockId": "block-v1:IIMBx+MK82x+BBA_DBE_B1+type@problem+block@af4732930107409c90a8d255ab18dac9"
