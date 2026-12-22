@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:34:04.515946+00:00",
+  "generatedAt": "2026-12-22T09:05:48.504752+00:00",
   "courses": [
     {
       "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
@@ -25,6 +25,19 @@
       "learnerHasAccess": true,
       "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+MK82x+BBA_DBE_B1/jump_to/block-v1:IIMBx+MK82x+BBA_DBE_B1+type@sequential+block@2749931d57ce4b1e873200e5e19af4a6",
       "blockId": "block-v1:IIMBx+MK82x+BBA_DBE_B1+type@problem+block@af4732930107409c90a8d255ab18dac9"
+    },
+    {
+      "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
+      "courseName": "Customer Relationship Management",
+      "courseArchived": false,
+      "title": "2.10 Continuous Learning Assessment",
+      "assignmentType": "Continuous Learning Assessments",
+      "category": "cla",
+      "dueAt": "2026-12-30T22:30:00+05:30",
+      "complete": false,
+      "learnerHasAccess": true,
+      "link": "",
+      "blockId": "block-v1:IIMBx+MK82x+BBA_DBE_B1+type@sequential+block@52c90f1878a04342869cd65b3a49e2b1"
     },
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
