@@ -1,6 +1,11 @@
 {
-  "generatedAt": "2026-12-22T09:05:48.504752+00:00",
+  "generatedAt": "2026-12-22T16:57:06.759372+00:00",
   "courses": [
+    {
+      "courseId": "course-v1:IIMBx+MD81x+BBA_DBE_B1",
+      "name": "Commercial Environment of Business",
+      "isArchived": false
+    },
     {
       "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
       "name": "Customer Relationship Management",
@@ -27,17 +32,30 @@
       "blockId": "block-v1:IIMBx+MK82x+BBA_DBE_B1+type@problem+block@af4732930107409c90a8d255ab18dac9"
     },
     {
-      "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
-      "courseName": "Customer Relationship Management",
+      "courseId": "course-v1:IIMBx+MD81x+BBA_DBE_B1",
+      "courseName": "Commercial Environment of Business",
       "courseArchived": false,
-      "title": "2.10 Continuous Learning Assessment",
-      "assignmentType": "Continuous Learning Assessments",
-      "category": "cla",
-      "dueAt": "2026-12-30T22:30:00+05:30",
+      "title": "Faculty Live Session",
+      "assignmentType": "Live Session",
+      "category": "liveSession",
+      "dueAt": "2027-01-11T18:00:00+05:30",
       "complete": false,
       "learnerHasAccess": true,
-      "link": "",
-      "blockId": "block-v1:IIMBx+MK82x+BBA_DBE_B1+type@sequential+block@52c90f1878a04342869cd65b3a49e2b1"
+      "link": "https://teams.microsoft.com/meet/495879180600676?p=RK7j5cZ5nNdUtQ0Om8",
+      "blockId": "ics:040000008200E00074C5B7101A82E008000000008D5ABC281592DD0100000000000000001000000040E8DC8BFF1F33479B81DAF2C11DA57A"
+    },
+    {
+      "courseId": "course-v1:IIMBx+MD81x+BBA_DBE_B1",
+      "courseName": "Commercial Environment of Business",
+      "courseArchived": false,
+      "title": "Faculty Live Session",
+      "assignmentType": "Live Session",
+      "category": "liveSession",
+      "dueAt": "2027-02-04T18:00:00+05:30",
+      "complete": false,
+      "learnerHasAccess": true,
+      "link": "https://teams.microsoft.com/meet/455411245941678?p=O2K2XyzcJQrhUqQA54",
+      "blockId": "ics:040000008200E00074C5B7101A82E00800000000CD0467D71592DD01000000000000000010000000D95A68150D5EFA4985A5A720B4DB8FDC"
     },
     {
       "courseId": "course-v1:IIMBx+PJ71x+BBA_DBE_B1",
