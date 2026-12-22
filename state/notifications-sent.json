@@ -16,6 +16,23 @@
       "course-v1:IIMBx+MK82x+BBA_DBE_B1|block-v1:IIMBx+MK82x+BBA_DBE_B1+type@problem+block@af4732930107409c90a8d255ab18dac9"
     ]
   },
+  "2026-12-30T22:30:00+05:30": {
+    "buckets": {
+      "12h": {
+        "id": "a73f290f-cccc-4a07-a024-aa91f78b8982",
+        "sendAfter": "2026-12-30T10:30:00+05:30",
+        "status": "scheduled"
+      },
+      "1h": {
+        "id": "e0475847-58b5-4acd-8cd1-cbdb0bcac4ac",
+        "sendAfter": "2026-12-30T21:30:00+05:30",
+        "status": "scheduled"
+      }
+    },
+    "members": [
+      "course-v1:IIMBx+MK82x+BBA_DBE_B1|block-v1:IIMBx+MK82x+BBA_DBE_B1+type@sequential+block@52c90f1878a04342869cd65b3a49e2b1"
+    ]
+  },
   "2027-03-01T22:30:00+05:30": {
     "buckets": {},
     "members": [
