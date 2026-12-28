@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:55:24.376603+00:00",
+  "generatedAt": "2026-12-28T11:47:18.203867+00:00",
   "courses": [
     {
       "courseId": "course-v1:IIMBx+MD81x+BBA_DBE_B1",
@@ -18,6 +18,19 @@
     }
   ],
   "deadlines": [
+    {
+      "courseId": "",
+      "courseName": "Web Application Development with Gen AI",
+      "courseArchived": false,
+      "title": "Faculty Live Session",
+      "assignmentType": "Live Session",
+      "category": "liveSession",
+      "dueAt": "2026-12-28T16:00:00+05:30",
+      "complete": false,
+      "learnerHasAccess": true,
+      "link": "https://teams.microsoft.com/meet/411066098618771?p=N1BqPAL3EeIjaqru7O",
+      "blockId": "ics:040000008200E00074C5B7101A82E008000000004D95FE019296DD01000000000000000010000000D72242EF33D87B4597CF7088B5034817"
+    },
     {
       "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
       "courseName": "Customer Relationship Management",
