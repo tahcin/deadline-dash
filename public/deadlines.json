@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T15:02:31.891079+00:00",
+  "generatedAt": "2026-12-30T17:45:28.313774+00:00",
   "courses": [
     {
       "courseId": "course-v1:IIMBx+MD81x+BBA_DBE_B1",
@@ -74,7 +74,7 @@
       "assignmentType": "Assignment",
       "category": "assignment",
       "dueAt": "2026-12-30T17:00:00+00:00",
-      "complete": false,
+      "complete": true,
       "learnerHasAccess": true,
       "link": "https://app.elevante.ai/courses/b597ab9c-22ac-47cf-bb40-a607274dab69/content/11468f0d-c845-4295-89b6-de5943b9d7ec",
       "blockId": "11468f0d-c845-4295-89b6-de5943b9d7ec"
@@ -245,6 +245,19 @@
       "learnerHasAccess": true,
       "link": "https://app.elevante.ai/courses/b597ab9c-22ac-47cf-bb40-a607274dab69/content/85055e99-7944-457c-92e5-7170bd4d3498",
       "blockId": "85055e99-7944-457c-92e5-7170bd4d3498"
+    },
+    {
+      "courseId": "course-v1:IIMBx+MK82x+BBA_DBE_B1",
+      "courseName": "Customer Relationship Management",
+      "courseArchived": false,
+      "title": "3.7 Continuous Learning Assessment - 3",
+      "assignmentType": "Continuous Learning Assessments",
+      "category": "cla",
+      "dueAt": "2027-01-06T22:30:00+05:30",
+      "complete": false,
+      "learnerHasAccess": true,
+      "link": "https://iimbx.edu.in/courses/course-v1:IIMBx+MK82x+BBA_DBE_B1/jump_to/block-v1:IIMBx+MK82x+BBA_DBE_B1+type@sequential+block@0d227a19ae7a402e8882acbb40a97cad",
+      "blockId": "block-v1:IIMBx+MK82x+BBA_DBE_B1+type@problem+block@ae20730cbae64fa8867a2bd81c988f5a"
     },
     {
       "courseId": "elevante:b597ab9c-22ac-47cf-bb40-a607274dab69",
