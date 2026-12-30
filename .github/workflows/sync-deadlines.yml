@@ -1,4 +1,4 @@
-name: Sync IIMBx Deadlines
+name: Sync Deadlines
 
 on:
   schedule:
@@ -29,6 +29,8 @@ jobs:
           IIMBX_EMAIL: ${{ secrets.IIMBX_EMAIL }}
           IIMBX_PASSWORD: ${{ secrets.IIMBX_PASSWORD }}
           OUTLOOK_ICS_URL: ${{ secrets.OUTLOOK_ICS_URL }}
+          ELEVANTE_EMAIL: ${{ secrets.ELEVANTE_EMAIL }}
+          ELEVANTE_PASSWORD: ${{ secrets.ELEVANTE_PASSWORD }}
 
       - name: Commit and push if changed
         run: |

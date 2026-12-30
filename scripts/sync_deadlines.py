@@ -345,6 +345,21 @@ def main() -> None:
 
     deadlines.extend(fetch_live_sessions(courses))
 
+    # Elevante is a second LMS with the same learner. It is optional so local
+    # runs without credentials still refresh the IIMBx feed.
+    import elevante_sync
+
+    if elevante_sync.configured():
+        try:
+            ev_courses, ev_deadlines = elevante_sync.fetch_elevante_deadlines()
+            courses.extend(ev_courses)
+            deadlines.extend(ev_deadlines)
+            print(f"found {len(ev_deadlines)} Elevante deadlines across {len(ev_courses)} courses")
+        except Exception as exc:  # keep the IIMBx feed alive if Elevante is down
+            print(f"WARN: Elevante sync failed: {exc}", file=sys.stderr)
+    else:
+        print("ELEVANTE_EMAIL/ELEVANTE_PASSWORD not set; skipping Elevante")
+
     now_ts = datetime.now(timezone.utc).timestamp()
     total = len(deadlines)
     deadlines = [d for d in deadlines if is_relevant(d, now_ts)]

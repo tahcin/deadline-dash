@@ -85,7 +85,9 @@ function normalizeAssessmentTitle(deadline) {
         if (num) return `Mid-Term ${num[1]}`;
     }
     const moduleMatch = t.match(/^\s*(\d+)\.\d+/) || t.match(/module\s+(\d+)/i);
-    return moduleMatch ? `Module ${moduleMatch[1]} ${label}` : label;
+    if (moduleMatch) return `Module ${moduleMatch[1]} ${label}`;
+    // Elevante quizzes live in this section too but keep their own titles.
+    return t.trim() || label;
 }
 
 function formatDueLabel(iso) {
@@ -214,7 +216,7 @@ function decorateMovedRow(li, deadline) {
 function renderRow(deadline, index) {
     const due = new Date(deadline.dueAt).getTime();
     const urgency = urgencyFor(due, Date.now());
-    const tag = extractCourseTag(deadline.courseId);
+    const tag = deadline.courseTag || extractCourseTag(deadline.courseId);
     const section = sectionFor(deadline);
     const li = document.createElement('li');
     li.className = 'row';
