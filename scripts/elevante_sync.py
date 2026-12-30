@@ -205,13 +205,15 @@ def _slug(text: str) -> str:
 def fetch_elevante_deadlines() -> tuple[list[dict], list[dict]]:
     """Return (courses, deadlines) ready to merge into public/deadlines.json."""
     session = requests.Session()
-    token = os.environ.get("ELEVANTE_TOKEN", "").strip()
+    email = os.environ.get("ELEVANTE_EMAIL", "").strip()
+    password = os.environ.get("ELEVANTE_PASSWORD", "").strip()
+    if email and password:
+        # Password login is durable; the cached token is only a local fallback.
+        token = login(session, email, password)
+    else:
+        token = os.environ.get("ELEVANTE_TOKEN", "").strip()
     if not token:
-        token = login(
-            session,
-            os.environ["ELEVANTE_EMAIL"],
-            os.environ["ELEVANTE_PASSWORD"],
-        )
+        raise RuntimeError("Elevante credentials missing (ELEVANTE_EMAIL/ELEVANTE_PASSWORD)")
 
     me = api_get(session, token, "/auth/me")
     org_id = me.get("orgId")
