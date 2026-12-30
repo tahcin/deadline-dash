@@ -31,6 +31,7 @@ jobs:
           OUTLOOK_ICS_URL: ${{ secrets.OUTLOOK_ICS_URL }}
           ELEVANTE_EMAIL: ${{ secrets.ELEVANTE_EMAIL }}
           ELEVANTE_PASSWORD: ${{ secrets.ELEVANTE_PASSWORD }}
+          ELEVANTE_TOKEN: ${{ secrets.ELEVANTE_TOKEN }}
 
       - name: Commit and push if changed
         run: |
